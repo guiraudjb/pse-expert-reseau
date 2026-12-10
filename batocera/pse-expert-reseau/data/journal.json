@@ -1,0 +1,331 @@
+{
+ "depot": "pse-expert-reseau",
+ "genere": "2026-12-10",
+ "modules": [
+  {
+   "m": "00-10 ANSSI - Rapport d'incident sur les cyberattaques ayant touché la DGFiP (2026)",
+   "ajout": "2026-09-29",
+   "maj": "2026-10-07"
+  },
+  {
+   "m": "09-10 PSE-ER F1-1 Caractéristiques des systèmes d'exploitation",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-20 PSE-ER F1-2 Réseaux informatiques - histoire et modèles OSI-DoD",
+   "ajout": "2026-09-03",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "09-30 PSE-ER F1-3 Systèmes Linux-Unix - histoire et familles",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-40 PSE-ER F1-4 Administration système Unix - introduction et missions",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-50 PSE-ER F1-5 Démarrage et arrêt d'un système Unix",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-60 PSE-ER F1-6 Systèmes de fichiers et disques Unix - RAID et entrelacement",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-70 PSE-ER F1-7 Commandes Linux-Unix essentielles",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-80 PSE-ER F1-8 Windows Server 2008 - découverte, installation, démarrage",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-90 PSE-ER F1-9 Windows Server 2008 - gestion de la mémoire",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-100 PSE-ER F1-10 Windows Server 2008 - systèmes de fichiers NTFS et autorisations",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-110 PSE-ER F1-11 Windows Server 2008 - mécanismes de sécurité",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-120 PSE-ER F1-12 Windows Server 2008 - sessions et périphériques",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-130 PSE-ER F2-1 Transmission de l'information - signal, supports, équipements",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-140 PSE-ER F2-2 Réseaux locaux - Ethernet et VLAN",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-150 PSE-ER F2-3 Réseaux sans fil et CPL",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-160 PSE-ER F2-4 Le protocole IP",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-170 PSE-ER F2-5 Plan d'adressage IPv4 - subnetting, VLSM, CIDR",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-180 PSE-ER F2-6 Linux-Unix - gestion des utilisateurs",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-190 PSE-ER F2-7 Linux-Unix - gestion des processus",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-200 PSE-ER F2-8 Linux-Unix - sauvegarde et restauration",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-210 PSE-ER F2-9 Linux-Unix - configuration réseau et services",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-220 PSE-ER F2-10 Linux-Unix - périphériques et impression",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-230 PSE-ER F2-11 Linux-Unix - commandes processus et réseau",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-240 PSE-ER F2-12 Windows Server 2008 - gestion du réseau",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-250 PSE-ER F2-13 Windows Server 2008 - DHCP et DNS",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-260 PSE-ER F2-14 Windows Server 2008 - services web IIS",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-270 PSE-ER F2-15 Windows Server 2008 - système de fichiers et pannes",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-280 PSE-ER F2-16 Windows Server 2008 - base de registre",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-290 PSE-ER F2-17 Windows Server 2008 - administration et optimisation",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-300 PSE-ER F3-1 Infrastructures réseau - Internet, Intranet, Extranet, VPN, proxy",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-310 PSE-ER F3-2 Routage IP - techniques, NAT, sécurité des routeurs",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-320 PSE-ER F3-3 MPLS et ATM",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-330 PSE-ER F3-4 Protocoles de transport - TCP et UDP",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-340 PSE-ER F3-5 Protocoles applicatifs - DNS, HTTP, FTP, SNMP, DHCP",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-350 PSE-ER F3-6 IPv6 - adressage, en-tête et transition",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-360 PSE-ER F4-1 La démarche de projet",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-370 PSE-ER F4-2 Administration réseau - principes et supervision",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-380 PSE-ER F4-3 Administration réseau - SNMP, MIB et cas pratiques",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-390 PSE-ER F4-4 Sécurité des SI - méthodologie EBIOS",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-400 PSE-ER F4-5 Menaces et attaques réseau",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-410 PSE-ER F4-6 Chiffrement, PKI et protocoles de sécurité",
+   "ajout": "2026-09-03",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "09-420 PSE-ER F4-7 Équipements de sécurité - firewall et honeypot",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-430 PSE-ER F4-8 Bonnes pratiques de sécurité opérationnelle",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-440 PSE-ER F4-9 Les 40 règles d'hygiène sécurité des SI",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-450 PSE-ER F5-1 Stockage en réseau et virtualisation",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-460 PSE-ER F5-2 Généralités sur les accès distants",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-470 PSE-ER F5-3 Qualité de service réseau (QoS)",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-480 PSE-ER F5-4 Accès distants - gestion de la mobilité",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-490 PSE-ER F5-5 Architectures Internet, Intranet, Extranet et essor du web",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-500 PSE-ER F5-6 Cloud computing",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-510 PSE-ER F6-1 SI de l'État - contexte interministériel, RIE et référentiels",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-520 PSE-ER F6-2 SI des ministères économiques et financiers",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-530 PSE-ER F6-3 Urbanisation des SI et référentiel d'interopérabilité RGI",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-540 PSE-ER F6-4 L'administration électronique",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-550 PSE-ER F6-5 Aspects juridiques de l'informatique",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-560 PSE-ER F6-6 Les marchés publics",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-570 PSE-ER F6-7 ToIP et convergence téléphonie-informatique",
+   "ajout": "2026-09-03",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "09-580 PSE-ER Synthèse globale - Mégaquiz des 57 modules",
+   "ajout": "2026-09-27",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "09-590 Évolution des architectures réseau d'entreprise - de l'ARPANET au Zero Trust",
+   "ajout": "2026-10-08",
+   "maj": "2026-10-08"
+  },
+  {
+   "m": "09-600 HPEH3C - Diagnostic Comware User-View",
+   "ajout": "2026-10-24",
+   "maj": "2026-10-24"
+  },
+  {
+   "m": "09-610 Supervision Réseau WAN et Conformité NIS2",
+   "ajout": "2026-10-25",
+   "maj": "2026-10-25"
+  },
+  {
+   "m": "09-620 OSPF sous Comware - mise en œuvre et dépannage du routage à état de liens sur HPE-H3C",
+   "ajout": "2026-10-31",
+   "maj": "2026-10-31"
+  },
+  {
+   "m": "09-630 Conception d'un réseau métropolitain MAN - topologies, redondance et haute disponibilité avec des équipements Comware",
+   "ajout": "2026-10-31",
+   "maj": "2026-10-31"
+  },
+  {
+   "m": "09-640 Étude de cas - déployer un réseau métropolitain MAN Comware avec routage OSPF",
+   "ajout": "2026-10-31",
+   "maj": "2026-10-31"
+  }
+ ]
+}
